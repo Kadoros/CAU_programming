@@ -1,0 +1,13 @@
+{
+    "files.associations": {
+        "stdlib.h": "c",
+        "ratio": "c",
+        "variant": "c",
+        "stdio.h": "c"
+    },
+    "cSpell.words": [
+        "discription",
+        "Hyeon",
+        "Phuket"
+    ]
+}

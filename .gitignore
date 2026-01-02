@@ -1,0 +1,9 @@
+# 과제 폴더 제외
+assignment1/
+assignment2/
+assignment3/
+assignment4/
+assignment4 copy/
+
+# 시험 폴더 제외
+exam/
